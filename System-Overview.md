@@ -1,0 +1,1 @@
+Include sketch, & explain how the Assignment Manager, db, Claudia, and Course Planner interact.
