@@ -1,4 +1,3 @@
-# Implementation Summary
 1. Calendar View:
 > Calendar view was developed using FullCalendar within the [Next.js](http://next.js/) application. The implemented feature includes Month, Week, and Day calendar views, allowing users to switch between different ways of viewing their schedules. Next and Previous buttons allow users to move between dates and the Today button allows them to return back to the current day. Sample events were added to demonstrate how assignments and personal events can appear on the calendar.
 * Event Selection: FullCalendar’s eventClick handler detects when a user selects an existing calendar event.
