@@ -18,6 +18,3 @@ The Course Planner will help students create semester schedules based on their d
 
 The Assignment Manager and Course Planner are designed to work together through shared scheduling information. Courses selected through the Course Planner can eventually be added to the student's calendar, allowing them to view classes alongside assignments and personal events. The database will provide shared storage for these components, while Claudia will use relevant assignment and calendar information to recommend which tasks students should prioritize. For the current sprint, development focuses on the Assignment Manager's user interface. Features such as database persistence, AI recommendations, and full integration between components are planned for later development.
 
-
-
-<img width="1130" height="954" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/14995731-362e-4abb-8103-b45e0769eef6" />
