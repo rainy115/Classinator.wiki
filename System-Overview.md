@@ -1,4 +1,4 @@
-## System Architecture
+![alt](url)## System Architecture
 
 Classinator is a web-based scheduling assistant designed to help George Mason University students organize academic assignments, personal commitments, and semester course planning. The system combines two primary components, the Assignment Manager and Course Planner, with an AI assistant named Claudia.
 The application uses Next.js and React for its frontend interface. The Assignment Manager provides a centralized calendar for managing assignments and personal events, while the Course Planner focuses on helping students organize future semester schedules. A database is planned to store assignment information, calendar events, and course planning data.
@@ -20,3 +20,4 @@ The Assignment Manager and Course Planner are designed to work together through 
 
 
 
+<img width="1130" height="954" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/14995731-362e-4abb-8103-b45e0769eef6" />
