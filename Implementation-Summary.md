@@ -15,12 +15,12 @@
 
 3. Add/Edit Event Component: 
 > The Add Event pop-up was developed as a separate React component within the Next.js application and is connected to the calendar's Add Event button. The form includes input fields for the Event Name, Event Date, Start Time, End Time, and Event Description. The pop-up uses React's useState to manage the event name input and supports closing the form by clicking outside of it. The component is currently a UI prototype, so event information is not yet saved to the calendar or a database.
-> Event Pop-up: Selecting Add Event from the calendar's + menu opens the event form.
-> Event Details: Users can enter an event name and provide a description of the event.
-> Date/Time Selection: Users can select the event date, start time, and end time using HTML date and time input controls.
-> Pop-up Interaction: The form can be closed by clicking outside the pop-up, returning the user to the calendar view.
-> State Management: React's useState manages the event name input and controls the visibility of the pop-up through the main calendar component.
-> Styling: A separate CSS module styles the pop-up layout, background overlay, input fields, and Save Event button to maintain consistency with the rest of the application.
+* Event Pop-up: Selecting Add Event from the calendar's + menu opens the event form.
+* Event Details: Users can enter an event name and provide a description of the event.
+* Date/Time Selection: Users can select the event date, start time, and end time using HTML date and time input controls.
+* Pop-up Interaction: The form can be closed by clicking outside the pop-up, returning the user to the calendar view.
+* State Management: React's useState manages the event name input and controls the visibility of the pop-up through the main calendar component.
+* Styling: A separate CSS module styles the pop-up layout, background overlay, input fields, and Save Event button to maintain consistency with the rest of the application.
 
 4. Tasks Due View: 
 > The Tasks Due view was implemented as a React component within the [Next.js](http://next.js/) application and sits below the Calendar view. It displays sample assignments with their titles, courses, and due dates in boxed rows. Assignments are sorted by due date, and users can check a box to mark the task as completed. The task list and calendar use the same React state, so assignments appear as events on the calendar (sample data for now).
