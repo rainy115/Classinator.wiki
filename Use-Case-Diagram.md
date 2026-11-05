@@ -1,4 +1,6 @@
-<img width="4238" alt="Blank diagram (2)" src="https://github.com/user-attachments/assets/6c722a09-fc4f-43e7-933c-aac9a34ba82f" />
+
+<img width="4238" alt="Blank diagram (3)" src="https://github.com/user-attachments/assets/cc65202c-d805-4e6f-bd90-77e4cb57e4bb" />
+
 
 # Classinator Use Case Diagram
 
