@@ -16,12 +16,10 @@ Each team member provides at least 4 design diagrams and implements them. Anothe
 - Detailed Class Diagram:
 <img width="800" alt="Detailed_class_diagram" src="https://github.com/user-attachments/assets/7e0379f2-565c-45c3-b06e-8cc8e9ea46cb" />
 
-
-Sequence Diagram:
-
+- Sequence Diagram:
 <img width="800"  alt="Assignment-Add" src="https://github.com/user-attachments/assets/29b71615-1b70-4e82-ba11-92fd13c20465" />
 
-Sequence Diagram:
+- Sequence Diagram:
 <img width="800" alt="Assignment-Edit" src="https://github.com/user-attachments/assets/2e180ac9-e58c-418e-9e5f-7e165427ad55" />
 
 
@@ -32,10 +30,10 @@ Sequence Diagram:
 - Detailed Class Diagram:
 
 - Sequence Diagram:
-<img width="800" height="600" alt="sequence1" src="https://github.com/user-attachments/assets/8588ad26-a80a-4ba8-bea7-a6670934d398" />
+<img width="900" alt="sequence1" src="https://github.com/user-attachments/assets/524b8eff-886e-4680-bb0d-7325c9826c9f" />
 
 - Sequence Diagram:
-<img width="800" height="600" alt="sequence2" src="https://github.com/user-attachments/assets/097268fe-79d4-4b11-983c-04c91e814004" />
+<img width="900" alt="sequence2" src="https://github.com/user-attachments/assets/dff02a62-a716-4dd0-8d69-2679aa33db6b" />
 
 
 ### Shiv Kumar
