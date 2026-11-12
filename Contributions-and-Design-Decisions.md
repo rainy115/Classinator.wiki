@@ -29,26 +29,30 @@ Sequence Diagram:
 - Conceptual Class Diagram:
 <img width="800" height="600" alt="Deliverable 04_ Layered Architecture (1)" src="https://github.com/user-attachments/assets/8c3d8bc3-8a1d-40cd-a954-2654cef9bce2" />
 
-- Detail Class Diagram:
+- Detailed Class Diagram:
 
 - Sequence Diagram:
+<img width="498" height="300" alt="sequence1" src="https://github.com/user-attachments/assets/8588ad26-a80a-4ba8-bea7-a6670934d398" />
+
 - Sequence Diagram:
+<img width="466" height="300" alt="sequence2" src="https://github.com/user-attachments/assets/097268fe-79d4-4b11-983c-04c91e814004" />
+
 
 ### Shiv Kumar
 - Conceptual Class Diagram:
-- Detail Class Diagram:
+- Detailed Class Diagram:
 - Sequence Diagram:
 - Sequence Diagram:
 
 ### Neil Raji John
 - Conceptual Class Diagram:
-- Detail Class Diagram:
+- Detailed Class Diagram:
 - Sequence Diagram:
 - Sequence Diagram:
 
 ### Ricky Paul
 - Conceptual Class Diagram:
-- Detail Class Diagram:
+- Detailed Class Diagram:
 - Sequence Diagram:
 - Sequence Diagram:
 
