@@ -32,10 +32,10 @@ Sequence Diagram:
 - Detailed Class Diagram:
 
 - Sequence Diagram:
-<img width="498" height="300" alt="sequence1" src="https://github.com/user-attachments/assets/8588ad26-a80a-4ba8-bea7-a6670934d398" />
+<img width="800" height="600" alt="sequence1" src="https://github.com/user-attachments/assets/8588ad26-a80a-4ba8-bea7-a6670934d398" />
 
 - Sequence Diagram:
-<img width="466" height="300" alt="sequence2" src="https://github.com/user-attachments/assets/097268fe-79d4-4b11-983c-04c91e814004" />
+<img width="800" height="600" alt="sequence2" src="https://github.com/user-attachments/assets/097268fe-79d4-4b11-983c-04c91e814004" />
 
 
 ### Shiv Kumar
