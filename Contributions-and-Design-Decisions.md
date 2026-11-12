@@ -19,13 +19,13 @@ Anoushka Chavan:
 ## Software Architecture
 Classinator is designed around 3 architectural layers that separate user interactions, application behavior and data storage.
 
-# 4.1 User Interface Layer
+### 4.1 User Interface Layer
 
 The UI layer contains the React Components responsible for displaying information and receiving user input.
 
 The primary components include the Calendar View, Add/Edit Assignment popup, Add/Edit Event popup, Tasks Due View, and Timeline View. These interfaces allow students to interact with their schedules without needing to directly manage the underlying application logic or stored data.
 
-# 4.2 Application Layer
+### 4.2 Application Layer
 
 The Application layer is responsible for the business logic associated with scheduling and managing assignments and personal events.
 
@@ -33,7 +33,7 @@ This includes processing user requests, validating event and assignment informat
 
 Implemented application modules: 
 
-# 4.3 Persistence Layer
+### 4.3 Persistence Layer
 
 The persistence layer is responsible for storing and retrieving application data so that scheduling information remains available across sessions.
 
