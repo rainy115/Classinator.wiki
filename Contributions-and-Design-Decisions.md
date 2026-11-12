@@ -9,15 +9,39 @@ Each team member provides at least 4 design diagrams and implements them. Anothe
 - Separation of Concerns: 
 - Dependency Inversion: 
 
-Anoushka Chavan:
+### Anoushka Chavan
 - Conceptual Class Diagram:
 <img width="800"   alt="Conceptual_class_diagram" src="https://github.com/user-attachments/assets/2082241c-9d73-4ad4-bebe-e49349ae045f" />
 
 - Detailed Class Diagram:
 <img width="800" alt="Detailed_class_diagram" src="https://github.com/user-attachments/assets/7e0379f2-565c-45c3-b06e-8cc8e9ea46cb" />
 
+### Allison Tran
+- Conceptual Class Diagram:
+- Detail Class Diagram:
+- Sequence Diagram:
+- Sequence Diagram:
+
+### Shiv Kumar
+- Conceptual Class Diagram:
+- Detail Class Diagram:
+- Sequence Diagram:
+- Sequence Diagram:
+
+### Neil Raji John
+- Conceptual Class Diagram:
+- Detail Class Diagram:
+- Sequence Diagram:
+- Sequence Diagram:
+
+### Ricky Paul
+- Conceptual Class Diagram:
+- Detail Class Diagram:
+- Sequence Diagram:
+- Sequence Diagram:
+
 ## Software Architecture
-Classinator is designed around 3 architectural layers that separate user interactions, application behavior and data storage.
+Classinator is designed around 3 architectural layers that separate user interactions, application behavior, and data storage.
 
 ### 4.1 User Interface Layer
 
