@@ -16,10 +16,13 @@ Each team member provides at least 4 design diagrams and implements them. Anothe
 - Detailed Class Diagram:
 <img width="800" alt="Detailed_class_diagram" src="https://github.com/user-attachments/assets/7e0379f2-565c-45c3-b06e-8cc8e9ea46cb" />
 
-Sequence Diagram:
-<img width="800"  alt="Assignment-Add" src="https://github.com/user-attachments/assets/21fe5c84-40f9-4ee6-883c-bc1946bb1973" />
 
 Sequence Diagram:
+
+<img width="800"  alt="Assignment-Add" src="https://github.com/user-attachments/assets/29b71615-1b70-4e82-ba11-92fd13c20465" />
+
+Sequence Diagram:
+<img width="800" alt="Assignment-Edit src="https://github.com/user-attachments/assets/2e180ac9-e58c-418e-9e5f-7e165427ad55" />
 
 
 ### Allison Tran
