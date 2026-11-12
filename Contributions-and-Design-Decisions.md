@@ -22,7 +22,7 @@ Sequence Diagram:
 <img width="800"  alt="Assignment-Add" src="https://github.com/user-attachments/assets/29b71615-1b70-4e82-ba11-92fd13c20465" />
 
 Sequence Diagram:
-<img width="800" alt="Assignment-Edit src="https://github.com/user-attachments/assets/2e180ac9-e58c-418e-9e5f-7e165427ad55" />
+<img width="800" alt="Assignment-Edit" src="https://github.com/user-attachments/assets/2e180ac9-e58c-418e-9e5f-7e165427ad55" />
 
 
 ### Allison Tran
