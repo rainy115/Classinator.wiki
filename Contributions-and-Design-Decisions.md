@@ -18,7 +18,7 @@ Each team member provides at least 4 design diagrams and implements them. Anothe
 
 ### Allison Tran
 - Conceptual Class Diagram:
-<img width="2160" height="1920" alt="Deliverable 04_ Layered Architecture (1)" src="https://github.com/user-attachments/assets/8c3d8bc3-8a1d-40cd-a954-2654cef9bce2" />
+<img width="800" height="600" alt="Deliverable 04_ Layered Architecture (1)" src="https://github.com/user-attachments/assets/8c3d8bc3-8a1d-40cd-a954-2654cef9bce2" />
 
 - Detail Class Diagram:
 
