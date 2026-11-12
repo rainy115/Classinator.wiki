@@ -14,4 +14,4 @@ Anoushka Chavan:
 <img width="800"   alt="Conceptual_class_diagram" src="https://github.com/user-attachments/assets/2082241c-9d73-4ad4-bebe-e49349ae045f" />
 
 - Detailed Class Diagram:
-<img width="800"alt="Detailed_class_diagram" src="https://github.com/user-attachments/assets/7e0379f2-565c-45c3-b06e-8cc8e9ea46cb" />
+<img width="800" alt="Detailed_class_diagram" src="https://github.com/user-attachments/assets/7e0379f2-565c-45c3-b06e-8cc8e9ea46cb" />
