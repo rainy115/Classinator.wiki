@@ -13,5 +13,5 @@
 | 2026-11-12 | Allison Tran | Task Organization | During implementation | Organized assignments by due date to support displaying upcoming tasks. |
 | 2026-11-12 | Allison Tran | Requirements/Design | No changes identified | Existing requirements and design were maintained. |
 | 2026-11-12 | Ricky Paul | Timeline Database Functionality | During implementation | Connected timeline view to MongoDB to load in real user assignments and events. |
-| 2026-11-12 | Ricky Paul | Timeline view UI/Logic | During implementation | Added "To" and "From" fields to the timeline view, allowing users to view their timeline of events and assignment in a specific timeframe. |
+| 2026-11-12 | Ricky Paul | Timeline View UI/Logic | During implementation | Added "To" and "From" fields to the timeline view, allowing users to view their timeline of events and assignment in a specific timeframe. |
 
