@@ -53,10 +53,10 @@ Each team member provides at least 4 design diagrams and implements them. Anothe
 <img width="1500" height="600" alt="c1diagram" src="https://github.com/user-attachments/assets/d621da3b-772d-4130-9ff5-27f789d2359f" />
 
 - Detailed Class Diagram:
-<img width="1700" height="700" alt="d1diagram" src="https://github.com/user-attachments/assets/faec75d7-b44a-4169-87bd-a865e5857064" />
+<img width="1700" height="600" alt="d1diagram" src="https://github.com/user-attachments/assets/faec75d7-b44a-4169-87bd-a865e5857064" />
 
 - Sequence Diagram:
-<img width="1800" height="600" alt="s1diagram" src="https://github.com/user-attachments/assets/456aa4d4-f7b9-4b4c-a579-67361ecd3cde" />
+<img width="1800" height="450" alt="s1diagram" src="https://github.com/user-attachments/assets/456aa4d4-f7b9-4b4c-a579-67361ecd3cde" />
 
 - Sequence Diagram:
 <img width="1200" height="600" alt="s2diagram" src="https://github.com/user-attachments/assets/0b5dd7fc-dea5-45ad-9a72-49b04ed86e69" />
