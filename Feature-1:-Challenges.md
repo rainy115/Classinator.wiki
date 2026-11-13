@@ -6,4 +6,4 @@
 
 3. One issue we ran into with the Timeline View was getting the dates and times to display correctly, as the original calendar events only included dates without specific times. To fix this we now had the sample events include specific times, and set assignments without a preset time to 11:59 PM, so everything could be sorted correctly and displayed in the right chronological order. 
 
-4. While developing the Add Event component, one challenge was integrating the popup into the existing calendar interface without interfering with other components. This required managing the popup's visibility using React state and ensuring it could be opened through the calendar's Add menu and closed by clicking outside the popup.
+4. While developing the Add Event component, one challenge was integrating the popup into the existing calendar interface without interfering with other components. This required managing the popup's visibility using React state and ensuring it could be opened through the calendar's Add menu and closed by clicking outside the popup. 
