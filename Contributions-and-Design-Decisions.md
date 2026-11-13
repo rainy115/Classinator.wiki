@@ -70,7 +70,7 @@ Each team member provides at least 4 design diagrams and implements them. Anothe
 
 ### Neil Raji John
 - Conceptual Class Diagram:
-<img width="1312" height="1199" alt="IMG_4238" src="https://github.com/user-attachments/assets/b754370c-e344-4183-b8e4-0cd9b6430c29" />
+<img width="1312" height="1000" alt="IMG_4238" src="https://github.com/user-attachments/assets/b754370c-e344-4183-b8e4-0cd9b6430c29" />
 
 - Detailed Class Diagram:
 <img width="900" height="1000" alt="IMG_4255" src="https://github.com/user-attachments/assets/023b2456-7c19-41ca-be5f-fc1d44f5dbea" />
