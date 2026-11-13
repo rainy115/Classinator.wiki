@@ -72,13 +72,13 @@ Each team member provides at least 4 design diagrams and implements them. Anothe
 - Conceptual Class Diagram:
 
 - Detailed Class Diagram:
-<img width="900" height="800" alt="IMG_4255" src="https://github.com/user-attachments/assets/023b2456-7c19-41ca-be5f-fc1d44f5dbea" />
+<img width="900" height="1000" alt="IMG_4255" src="https://github.com/user-attachments/assets/023b2456-7c19-41ca-be5f-fc1d44f5dbea" />
 
 - Sequence Diagram:
-<img width="1800" height="400" alt="IMG_9510" src="https://github.com/user-attachments/assets/63784a82-2b11-48a3-8ed8-8cba75332a65" />
+<img width="1800" height="600" alt="IMG_9510" src="https://github.com/user-attachments/assets/63784a82-2b11-48a3-8ed8-8cba75332a65" />
 
 - Sequence Diagram:
-<img width="1800" height="400" alt="fourth" src="https://github.com/user-attachments/assets/02cb4faa-4255-4d48-a41b-353251d64635" />
+<img width="1800" height="600" alt="fourth" src="https://github.com/user-attachments/assets/02cb4faa-4255-4d48-a41b-353251d64635" />
 
 
 ### Ricky Paul
