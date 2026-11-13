@@ -64,9 +64,15 @@ Each team member provides at least 4 design diagrams and implements them. Anothe
 
 ### Shiv Kumar
 - Conceptual Class Diagram:
+<img width="1536" height="1024" alt="Shiv Kumar Assigmenment Relationsips" src="https://github.com/user-attachments/assets/339f4dc2-8ed5-43f3-9de3-c9ad01a07789" />
 - Detailed Class Diagram:
+<img width="1672" height="941" alt="Shiv Kumar Calendar UML Diagram" src="https://github.com/user-attachments/assets/f4c12d56-910e-4d53-9d3a-2dbda763f8a3" />
 - Sequence Diagram:
+<img width="1536" height="1024" alt="Shiv Kumar Loading UML " src="https://github.com/user-attachments/assets/be73d582-78d4-49a1-95c5-a1becd7a8d59" />
 - Sequence Diagram:
+<img width="1536" height="1024" alt="Shiv Kumar Adding Event UML" src="https://github.com/user-attachments/assets/6a3ac47e-7aa5-4102-88cd-69dd3ead3c75" />
+
+
 
 ### Neil Raji John
 - Conceptual Class Diagram:
