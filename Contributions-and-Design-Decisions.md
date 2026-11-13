@@ -2,12 +2,36 @@
 
 Describe how the work was distributed for development purposes and mention who implemented each piece and based on which design documents and their source code. If multiple people have worked on one piece, document the % of contribution of each member with respect to that piece.
 
+### Anoushka Chavan + Allison Tran -- Add/Edit Assignment (50% each):
+- Collaborated on assignment functionality, including assignment classes, the assignment form, creating and editing assignments, and frequency scheduling.
+- Anoushka created 4 design diagrams for Add/Edit Assignment.
+
+### Allison Tran + Anoushka Chavan -- Tasks Due View (50% each):
+- Collaborated on the Tasks Due View
+- Allison adapted and reused Anoushka's assignment implementation to support task display, sorting assignments by due date, and marking assignments as complete.
+- Allison created 4 design diagrams for Task Due View.
+
+### Shiv Kumar -- Calendar View 
+- Implemented calendar classes and calendar interactions.
+- Added functionality to display assignments and personal events on the calendar.
+- [add implemented features + corresponding design documents]
+
+### Neil Raji John -- Add/Edit Events
+- Implemented event classes and the event form.
+- Added functionality for creating and editing personal events.
+- [add implemented features + corresponding design documents]
+
+### Ricky Paul -- Timeline View
+- Implemented timeline classes.
+- [add implemented features]
+- Created 4 design diagrams for Timeline View.
+
 
 ## Design Decisions
 Each team member provides at least 4 design diagrams and implements them. Another team member must verify and approve them once in the repo. The points are awarded only if the code runs, and it is consistent with its design. Not adhering to software quality principles will cause deductions.
-- Single Responsibility:
-- Separation of Concerns: 
-- Dependency Inversion: 
+- Single Responsibility: Each component and class should have one primary responsibility. For example, the Calendar View handles displaying scheduled assignments and events, while assignment-related functionality handles creating and editing assignments.
+- Separation of Concerns: Classinator separates the user interface, application logic, and data persistence into three architectural layers. React components handle user interactions, the application layer handles scheduling operations and validation, and MongoDB stores application data.
+- Dependency Inversion:
 
 ### Anoushka Chavan
 - Conceptual Class Diagram:
@@ -80,6 +104,12 @@ The Application layer is responsible for the business logic associated with sche
 This includes processing user requests, validating event and assignment information, handling creation and modification operations, and coordinating changes between the interface and the persistence layer.
 
 Implemented application modules: 
+* Assignment creation and editing
+* Assignment validation and updates
+* Frequency scheduling
+* Event creation and editing
+* Calendar and timeline data processing
+* Task sorting and completion status
 
 ### 4.3 Persistence Layer
 
@@ -87,7 +117,10 @@ The persistence layer is responsible for storing and retrieving application data
 
 Database: MongoDB
 
-Store Information: 
+Store Information:
+* Assignments: Assignment titles, descriptions, due dates, associated courses, frequency settings, and completion status
+* Events: Event titles, descriptions, dates, times, and other event details
+* User information: Any user-related information stored by the application
 
 
 
