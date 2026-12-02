@@ -9,9 +9,9 @@ Document the changes if any to your requirements, architecture, and/or design. B
 ## Contributions and Design Decisions
 Describe how the work was distributed for development purposes and mention who implemented each piece and based on which design documents and their source code. If multiple people have worked on one piece, document the % of contribution of each member with respect to that piece. 
 
-### Anoushka Chavan + Allison Tran -- Add/Edit Assignment (50% each):
+### Anoushka Chavan -- :
 
-### Allison Tran + Anoushka Chavan -- Tasks Due View (50% each):
+### Allison Tran -- :
 
 ### Shiv Kumar -- Calendar View 
 
