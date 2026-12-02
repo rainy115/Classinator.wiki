@@ -23,11 +23,11 @@ Describe how the work was distributed for development purposes and mention who i
 
 ### Anoushka Chavan
 - Conceptual Class Diagram:
-<img width="1713" height="940" alt="Conceptual class diagram" src="https://github.com/user-attachments/assets/f292cf24-8f77-4764-9b93-7f1c8c05067e" />
+<img width="800"  alt="Conceptual class diagram" src="https://github.com/user-attachments/assets/f292cf24-8f77-4764-9b93-7f1c8c05067e" />
 
 
 - Detailed Class Diagram:
-<img width="1133" height="816" alt="Detailed Class Diagram" src="https://github.com/user-attachments/assets/e42971fa-e6b4-4938-b4fc-9ac7b584598e" />
+<img width="800"  alt="Detailed Class Diagram" src="https://github.com/user-attachments/assets/e42971fa-e6b4-4938-b4fc-9ac7b584598e" />
 
 
 - Sequence Diagram:
