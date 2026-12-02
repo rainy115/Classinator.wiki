@@ -31,9 +31,11 @@ Describe how the work was distributed for development purposes and mention who i
 
 
 - Sequence Diagram:
+<img width="800" alt="Sequence Diagram 1" src="https://github.com/user-attachments/assets/0f32dcaa-0834-4dae-a20e-2332007d4542" />
 
 
 - Sequence Diagram:
+<img width="800" alt="Sequence Diagram 2" src="https://github.com/user-attachments/assets/c0ca5b28-445d-4ab0-bfe7-0efbe7ca4eed" />
 
 
 
