@@ -80,6 +80,14 @@ Describe how the work was distributed for development purposes and mention who i
 - Sequence Diagram:
 - Sequence Diagram:
 
+## Agreement minutes with the GTA
+* Chosen feature being the prioritizer + Claudia AI Chatbot Feature
+* The Page reflect the storyboards more accurately
+* Keep the project tab up to date
+* Better UX design for User Friendliness
+
 ## [Technology Used](https://github.com/rainy115/Classinator/wiki/Technology-Used)
+
+
 
 ## [Software Reuse](https://github.com/rainy115/Classinator/wiki/Software-Reuse)
