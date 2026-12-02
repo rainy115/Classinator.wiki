@@ -7,10 +7,34 @@ Document the changes if any to your requirements, architecture, and/or design. B
 
 ## [Technology Used](https://github.com/rainy115/Classinator/wiki/Technology-Used)
 Briefly discuss the technologies that you have used (language, platform, patterns, etc.). 
-
+* **Javascript:** Serves as the primary programming language for implementing frontend interactions and application functionality
+* **React:** Provides reusable components for the application’s interfaces, including the calendar, event forms, and task displays.
+* **Next.js:** Provides the web application framework and structure for the frontend and planned server-side functionality.
+* **FullCalender:** Provides the calendar interface, supporting Month, Week, and Day views, date navigation, and event interactions.
+* **CSS Modules:** Allow individual components to maintain their own styling without interfering with other parts of the application.
+* **Git and GitHub**: Support version control, collaborative development, pull requests, code reviews, and project documentation.
+* **MongoDB:** Our selected database for storing and retrieving assignment and personal event information. MongoDB uses a flexible document-based data model that allows us to manage scheduling information and support persistent storage across application sessions.
+* **Component-Based Architecture:** We organize the application into reusable React components, making features easier to maintain, modify, and develop independently.
+* **Web Application Platform:** Classinator is developed as a web-based application using Next.js, allowing users to access its scheduling and assignment management features through a browser.
+(TO BE UPDATED)
 
 ## Contributions and Design Decisions
 Describe how the work was distributed for development purposes and mention who implemented each piece and based on which design documents and their source code. If multiple people have worked on one piece, document the % of contribution of each member with respect to that piece. 
+
+### Anoushka Chavan
+- Conceptual Class Diagram:
+
+<img width="800"alt="Conceptual class diagram" src="https://github.com/user-attachments/assets/fa0c1471-6ee3-4258-9821-a0a734d9827d" />
+
+- Detailed Class Diagram:
+
+<img width="800"alt="Detailed Class Diagram" src="https://github.com/user-attachments/assets/58f4326b-5b23-4b44-a06b-1c5bb4b24ebe" />
+
+- Sequence Diagram:
+
+
+- Sequence Diagram:
+
 
 
 ## [Software Reuse](https://github.com/rainy115/Classinator/wiki/Software-Reuse)
