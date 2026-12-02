@@ -5,21 +5,20 @@
 ## [Change Log](https://github.com/rainy115/Classinator/wiki/Change-Log)
 Document the changes if any to your requirements, architecture, and/or design. Briefly discuss when those changes were identified and how your team accommodated those changes. 
 
-## [Technology Used](https://github.com/rainy115/Classinator/wiki/Technology-Used)
-Briefly discuss the technologies that you have used (language, platform, patterns, etc.). 
-* **Javascript:** Serves as the primary programming language for implementing frontend interactions and application functionality
-* **React:** Provides reusable components for the application’s interfaces, including the calendar, event forms, and task displays.
-* **Next.js:** Provides the web application framework and structure for the frontend and planned server-side functionality.
-* **FullCalender:** Provides the calendar interface, supporting Month, Week, and Day views, date navigation, and event interactions.
-* **CSS Modules:** Allow individual components to maintain their own styling without interfering with other parts of the application.
-* **Git and GitHub**: Support version control, collaborative development, pull requests, code reviews, and project documentation.
-* **MongoDB:** Our selected database for storing and retrieving assignment and personal event information. MongoDB uses a flexible document-based data model that allows us to manage scheduling information and support persistent storage across application sessions.
-* **Component-Based Architecture:** We organize the application into reusable React components, making features easier to maintain, modify, and develop independently.
-* **Web Application Platform:** Classinator is developed as a web-based application using Next.js, allowing users to access its scheduling and assignment management features through a browser.
-(TO BE UPDATED)
 
 ## Contributions and Design Decisions
 Describe how the work was distributed for development purposes and mention who implemented each piece and based on which design documents and their source code. If multiple people have worked on one piece, document the % of contribution of each member with respect to that piece. 
+
+### Anoushka Chavan + Allison Tran -- Add/Edit Assignment (50% each):
+
+### Allison Tran + Anoushka Chavan -- Tasks Due View (50% each):
+
+### Shiv Kumar -- Calendar View 
+
+### Neil Raji John -- Add/Edit Events
+
+### Ricky Paul -- Timeline View
+
 
 ### Anoushka Chavan
 - Conceptual Class Diagram:
@@ -37,7 +36,31 @@ Describe how the work was distributed for development purposes and mention who i
 - Sequence Diagram:
 <img width="800" alt="Sequence Diagram 2" src="https://github.com/user-attachments/assets/c0ca5b28-445d-4ab0-bfe7-0efbe7ca4eed" />
 
+### Allison Tran
+- Conceptual Class Diagram:
+- Detailed Class Diagram:
+- Sequence Diagram:
+- Sequence Diagram:
 
+### Ricky Paul
+- Conceptual Class Diagram:
+- Detailed Class Diagram:
+- Sequence Diagram:
+- Sequence Diagram:
+
+### Shiv Kumar
+- Conceptual Class Diagram:
+- Detailed Class Diagram:
+- Sequence Diagram:
+- Sequence Diagram:
+
+### Neil Raji John
+- Conceptual Class Diagram:
+- Detailed Class Diagram:
+- Sequence Diagram:
+- Sequence Diagram:
+
+## [Technology Used](https://github.com/rainy115/Classinator/wiki/Technology-Used)
 
 ## [Software Reuse](https://github.com/rainy115/Classinator/wiki/Software-Reuse)
 If you have reused code (methods, classes, components, etc.), provide details of the elements that have been reused and include attributions to the original author(s) [if you followed tutorials, stack overflow posts, etc., include links to those as well]. Also discuss if reuse was beneficial (why/why not)
