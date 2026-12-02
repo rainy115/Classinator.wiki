@@ -2,10 +2,10 @@
 ## Software Design & Implementation
 ## What is Next?
 
-## [Change log](https://github.com/rainy115/Classinator/wiki/Change-Log)
+## [Change Log](https://github.com/rainy115/Classinator/wiki/Change-Log)
 Document the changes if any to your requirements, architecture, and/or design. Briefly discuss when those changes were identified and how your team accommodated those changes. 
 
-## [Technology used](https://github.com/rainy115/Classinator/wiki/Technology-Used)
+## [Technology Used](https://github.com/rainy115/Classinator/wiki/Technology-Used)
 Briefly discuss the technologies that you have used (language, platform, patterns, etc.). 
 
 
