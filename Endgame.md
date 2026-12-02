@@ -1,5 +1,24 @@
 ## Takeaways From UX Design
 ## Software Design & Implementation
+# Storyboards:
+
+User Story 2.1 Storyboard
+
+
+User Story 2.2 Storyboard
+
+Or 
+
+
+User Story 2.3 Storyboard
+
+
+User Story 2.4 Storyboard
+
+
+User Story 2.5 Storyboard
+
+
 ## What is Next?
 1. Replace the remaining hard-coded sample data with database data, and make every saved item (assignments, events, priority) appear everywhere it should.
 2. Finish the gaps found in our usability evaluation: delete, clear error messages on the event form, and a consistent theme across all views.
