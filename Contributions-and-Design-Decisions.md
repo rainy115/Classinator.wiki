@@ -29,9 +29,6 @@ Describe how the work was distributed for development purposes and mention who i
 
 ## Design Decisions
 Each team member provides at least 4 design diagrams and implements them. Another team member must verify and approve them once in the repo. The points are awarded only if the code runs, and it is consistent with its design. Not adhering to software quality principles will cause deductions.
-- Single Responsibility: Each component and class should have one primary responsibility. For example, the Calendar View handles displaying scheduled assignments and events, while assignment-related functionality handles creating and editing assignments.
-- Separation of Concerns: Classinator separates the user interface, application logic, and data persistence into three architectural layers. React components handle user interactions, the application layer handles scheduling operations and validation, and MongoDB stores application data.
-- Dependency Inversion:
 
 ### Anoushka Chavan
 - Conceptual Class Diagram:
