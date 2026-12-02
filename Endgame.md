@@ -18,13 +18,17 @@ Document the changes if any to your requirements, architecture, and/or design. B
 ## Contributions and Design Decisions
 Describe how the work was distributed for development purposes and mention who implemented each piece and based on which design documents and their source code. If multiple people have worked on one piece, document the % of contribution of each member with respect to that piece. 
 
-### Anoushka Chavan -- Priority Sidebar + Output:
+### Anoushka Chavan -- Priority Sidebar + Output (100%):
 * Priority handler/output display
 * Priority List saved to the database
 * scoring function to calculate priority
 * ranked list from the scoring function
 
-### Allison Tran -- :
+### Allison Tran -- UI (100%):
+* Ask Claudia indicator
+* Popup overlay
+* 3 preset questions
+* Loading/Error states
 
 ### Shiv Kumar -- 
 
@@ -51,7 +55,9 @@ Describe how the work was distributed for development purposes and mention who i
 <img width="800" alt="Sequence Diagram 2" src="https://github.com/user-attachments/assets/c0ca5b28-445d-4ab0-bfe7-0efbe7ca4eed" />
 
 ### Allison Tran
-- Conceptual Class Diagram:
+- Conceptual Class Diagram
+<img width="800" alt="Deliverable 05_ Conceptual Diagram" src="https://github.com/user-attachments/assets/7c862600-e5f1-45e1-9992-f7658665f43d" />
+
 - Detailed Class Diagram:
 <img width="800" alt="detailed-class2" src="https://github.com/user-attachments/assets/1a8102bd-bbc5-4e8a-90a1-1858b97ad030" />
 
