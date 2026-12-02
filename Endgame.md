@@ -17,11 +17,11 @@ Describe how the work was distributed for development purposes and mention who i
 
 ### Allison Tran -- :
 
-### Shiv Kumar -- Calendar View 
+### Shiv Kumar -- 
 
-### Neil Raji John -- Add/Edit Events
+### Neil Raji John -- 
 
-### Ricky Paul -- Timeline View
+### Ricky Paul -- 
 
 
 ### Anoushka Chavan
