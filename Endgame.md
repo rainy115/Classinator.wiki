@@ -42,12 +42,6 @@ Describe how the work was distributed for development purposes and mention who i
 - Sequence Diagram:
 - Sequence Diagram:
 
-### Ricky Paul
-- Conceptual Class Diagram:
-- Detailed Class Diagram:
-- Sequence Diagram:
-- Sequence Diagram:
-
 ### Shiv Kumar
 - Conceptual Class Diagram:
 - Detailed Class Diagram:
@@ -60,7 +54,12 @@ Describe how the work was distributed for development purposes and mention who i
 - Sequence Diagram:
 - Sequence Diagram:
 
+### Ricky Paul
+- Conceptual Class Diagram:
+- Detailed Class Diagram:
+- Sequence Diagram:
+- Sequence Diagram:
+
 ## [Technology Used](https://github.com/rainy115/Classinator/wiki/Technology-Used)
 
 ## [Software Reuse](https://github.com/rainy115/Classinator/wiki/Software-Reuse)
-If you have reused code (methods, classes, components, etc.), provide details of the elements that have been reused and include attributions to the original author(s) [if you followed tutorials, stack overflow posts, etc., include links to those as well]. Also discuss if reuse was beneficial (why/why not)
