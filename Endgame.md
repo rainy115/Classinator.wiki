@@ -18,7 +18,7 @@ Document the changes if any to your requirements, architecture, and/or design. B
 ## Contributions and Design Decisions
 Describe how the work was distributed for development purposes and mention who implemented each piece and based on which design documents and their source code. If multiple people have worked on one piece, document the % of contribution of each member with respect to that piece. 
 
-### Anoushka Chavan -- :
+### Anoushka Chavan -- Priority Sidebar + Output:
 * Priority handler/output display
 * Priority List saved to the database
 * scoring function to calculate priority
