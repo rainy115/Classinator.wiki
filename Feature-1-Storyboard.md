@@ -36,7 +36,12 @@ Classinator's calendar management feature allows students to manage assignments,
 <img width="512" height="300" alt="Storyboard_Ricky" src="https://github.com/user-attachments/assets/e36c3ef2-80f1-4b57-ae88-16de3a54ff29" />
 
 ### User Story 1.5 – Neil: Editing and Deleting Events
-<img width="1231" height="757" alt="Storyboard_Neil" src="https://github.com/user-attachments/assets/a1500d83-a6ba-48e8-89ff-b55186d050d4" />
+<img width="512" alt="Storyboard_Neil" src="https://github.com/user-attachments/assets/a1500d83-a6ba-48e8-89ff-b55186d050d4" />
+
+### Additional Boards:
+
+<img width="512" height="434" alt="Storyboard_Event" src="https://github.com/user-attachments/assets/dffddc70-f5df-425c-ad25-25931cd38a8f" />
+<img width="512" height="434" alt="Storyboard_assignment" src="https://github.com/user-attachments/assets/07844426-f533-4e90-8a28-135af50a7f92" />
 
 
 ## Interface Inputs and System Feedback
