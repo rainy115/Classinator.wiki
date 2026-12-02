@@ -39,8 +39,14 @@ Describe how the work was distributed for development purposes and mention who i
 ### Allison Tran
 - Conceptual Class Diagram:
 - Detailed Class Diagram:
+<img width="800" alt="detailed-class2" src="https://github.com/user-attachments/assets/1a8102bd-bbc5-4e8a-90a1-1858b97ad030" />
+
 - Sequence Diagram:
+<img width="800" alt="sequence3" src="https://github.com/user-attachments/assets/78e597d8-ab2c-407f-aff1-6e8042dddb7d" />
+
 - Sequence Diagram:
+<img width="800" alt="sequence4" src="https://github.com/user-attachments/assets/d3f2abfc-95ce-467c-843f-fe08a344736d" />
+
 
 ### Shiv Kumar
 - Conceptual Class Diagram:
