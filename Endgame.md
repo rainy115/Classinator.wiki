@@ -1,6 +1,6 @@
 ## Takeaways From UX Design
 ## Software Design & Implementation
-# Storyboards:
+### Storyboards:
 
 User Story 2.1 Storyboard
 
