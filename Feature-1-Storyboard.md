@@ -22,19 +22,22 @@ Classinator's calendar management feature allows students to manage assignments,
 ## Individual User Storyboards
 
 ### User Story 1.1 – Allison: Adding Assignments
-![Allison Storyboard](https://raw.githubusercontent.com/rainy115/Classinator/main/Allison_Storyboard.png)
+<img width="512" height="149" alt="Storyboard_Allison" src="https://github.com/user-attachments/assets/327ed5a7-851c-4886-94b9-3006f1d6bb49" />
+
 
 ### User Story 1.2 – Anoushka: Editing Deadlines
-![Anoushka Storyboard](https://raw.githubusercontent.com/rainy115/Classinator/main/Anoushka_Storyboard.png)
+<img width="512" height="376" alt="Storyboard_Anoushka" src="https://github.com/user-attachments/assets/13104a9b-6181-41aa-85da-2c3cbb6a94d4" />
 
 ### User Story 1.3 – Shiv: Importing Canvas Assignments
-![Shiv Storyboard](https://raw.githubusercontent.com/rainy115/Classinator/main/Shiv_Storyboard.png)
+<img width="512" height="391" alt="Storyboard_Shiv" src="https://github.com/user-attachments/assets/f26f2b68-84b0-4fc1-a538-feb5412d558f" />
+
 
 ### User Story 1.4 – Ricky: Managing Academic and Personal Events
-![Ricky Storyboard](https://raw.githubusercontent.com/rainy115/Classinator/main/Ricky_Storyboard.png)
+<img width="512" height="300" alt="Storyboard_Ricky" src="https://github.com/user-attachments/assets/e36c3ef2-80f1-4b57-ae88-16de3a54ff29" />
 
 ### User Story 1.5 – Neil: Editing and Deleting Events
-![Neil Storyboard](https://raw.githubusercontent.com/rainy115/Classinator/main/Neil_Storyboard.png)
+<img width="1231" height="757" alt="Storyboard_Neil" src="https://github.com/user-attachments/assets/a1500d83-a6ba-48e8-89ff-b55186d050d4" />
+
 
 ## Interface Inputs and System Feedback
 
