@@ -1,6 +1,11 @@
 ## Takeaways From UX Design
 ## Software Design & Implementation
 ## What is Next?
+1. Replace the remaining hard-coded sample data with database data, and make every saved item (assignments, events, priority) appear everywhere it should.
+2. Finish the gaps found in our usability evaluation: delete, clear error messages on the event form, and a consistent theme across all views.
+3. Add user accounts, so each student sees only their own assignments, and move the AI key and database settings into documented environment configuration.
+4. Add automated tests for the services (priority scoring, validation) and a sample environment file so a new teammate can run the app from a fresh clone.
+
 
 ## [Change Log](https://github.com/rainy115/Classinator/wiki/Change-Log)
 Document the changes if any to your requirements, architecture, and/or design. Briefly discuss when those changes were identified and how your team accommodated those changes. 
