@@ -42,7 +42,7 @@ User Story 2.2 Storyboard
 <img width="800" height="600" alt="2.2 Storyboard" src="https://github.com/user-attachments/assets/63dcf2ab-8cc8-444a-887c-a43e2b46d6b9" />
 
 User Story 2.3 Storyboard
-<img width="800" height="600" alt="2.3 Storyboard" src="https://github.com/user-attachments/assets/cb7da1af-16bd-4a0f-bcac-678b67ca33fe" />
+<img width="800" height="600" alt="2.3 Storyboard" src="https://github.com/user-attachments/assets/fdaffe2d-cc9a-4cfa-91d7-e2c9255a6bd3" />
 
 
 User Story 2.4 Storyboard
