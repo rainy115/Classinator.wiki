@@ -1,21 +1,34 @@
 ## Takeaways From UX Design
 ### How UX Refined Our Product
-**Ask AI" indicator and overlay with three questions**
-* Before: [screenshot of assignment with no help available]
-* After: [screenshot of indicator in task due view + overlay showing question and answer]
-* Why: the problem is knowing what to do first, not seeing what is due. Putting the help next to the assignment it is about, with preset questions, means they do not have to type or explain context. The loading message shows system status, and the close control keeps the user in charge.
+**Claudia AI Assistant Interface**
+* [screenshot of claudia pop up showing preset questions here]
+* The Claudia AI assistant was added to the Upcoming Deadlines section through an easily accessible button. Clicking the button opens a popup containing three preset questions that users can select to get help organizing and prioritizing their assignments. The interface also includes loading and error states to provide feedback while the assistant processes a request.
+- **UX improvement:** The popup keeps Claudia accessible without requiring users to leave their current page. Preset questions also make the feature easier to use because users do not have to come up with a prompt themselves. Loading and error messages help users understand what is happening instead of leaving them unsure whether their request was submitted.
 
-**another one**
-* Before:
-* After:
-* Why:
+**Upcoming Deadlines and Task Organization**
+* screenshot of the upcoming deadlines here
+* The Upcoming Deadlines section organizes assignments by their due dates so users can quickly identify which tasks need their attention. This gives users a more focused view of their workload instead of requiring them to look through every item on the calendar.
+- **UX improvement:** Organizing assignments by due date helps users prioritize their work and makes important deadlines easier to recognize. It also provides a quick way to check upcoming tasks without navigating through different pages.
 
 **one more**
-* Before:
-* After:
-* Why:
+* placeholder
+- **UX improvement:**
+
 
 ### Problems During Design
+**Problem 1: Supporting Repeating Assignments**
+* Problem: The original assignment design did not fully account for assignments that repeat on a regular schedule. Users needed a way to set assignment frequency instead of manually creating each occurrence.
+
+* Design solution: The team needed to update the assignment recording process to include frequency settings. This could involve adding a settings section or bar to the Add/Edit Assignment interface.
+
+* [screenshot of add/edit assignment design diagram or earlier version of the assignment form alongside the updated design showing the frequency settings]
+
+**Problem 2: Filtering the Timeline by Date Range**
+* Problem: The original timeline view did not provide users with an easy way to view assignments and events within a specific timeframe. Showing everything from the current date onward could make it harder for users to focus on a particular period.
+
+* Design solution: The team incorporated "From" and "To" date fields into the Timeline View design. This allows users to select a timeframe and view only the assignments and events relevant to that period.
+
+* screenshot of timeline view design diagram showing the "from" and to" fields
 
 
 ## Software Design & Implementation
