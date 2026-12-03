@@ -150,7 +150,9 @@ Describe how the work was distributed for development purposes and mention who i
 <img width="3595" height="2075" alt="04_custom_question" src="https://github.com/user-attachments/assets/d1428b35-050b-4cba-ba13-8e6219c4c891" />
 
 ### Neil Raji John
-- Conceptual Class Diagram:
+- Conceptual Class Diagram: 
+<img width="1654" height="1414" alt="image" src="https://github.com/user-attachments/assets/2a432cf1-7e98-42dd-8ea1-77420ca6152b" />
+
 - Detailed Class Diagram:
 - Sequence Diagram:
 - Sequence Diagram:
