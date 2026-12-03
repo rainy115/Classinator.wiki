@@ -96,9 +96,9 @@ Describe how the work was distributed for development purposes and mention who i
 * Edited Ricky’s part to support asking for the 3 skills
 
 ### Neil Raji John -- AI JSON Request Builder:
-* Implemented the JSON request builder for Claudia.
-* Validated and formatted user questions, assignments, and calendar events.
-* Integrated structured JSON into predefined and custom AI prompts.
+* Built JSON request packet for Claudia
+* Added input validation and formatted assignment and event data
+* Connected JSON request builder to Claudia's prompts
 
 ### Ricky Paul -- Claudia API Routing + Prompting/Context (100%)
 * Set up Gemini API client
