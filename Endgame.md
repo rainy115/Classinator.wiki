@@ -151,16 +151,16 @@ Describe how the work was distributed for development purposes and mention who i
 
 ### Neil Raji John
 - Conceptual Class Diagram: 
-<img width="1654" height="1100" alt="image" src="https://github.com/user-attachments/assets/2a432cf1-7e98-42dd-8ea1-77420ca6152b" />
+<img width="1654" height="900" alt="image" src="https://github.com/user-attachments/assets/2a432cf1-7e98-42dd-8ea1-77420ca6152b" />
 
 - Detailed Class Diagram: 
-<img width="1192" height="1100" alt="image" src="https://github.com/user-attachments/assets/8538e8db-7bea-4d00-83cd-faf63894bbb2" />
+<img width="1000" height="900" alt="image" src="https://github.com/user-attachments/assets/8538e8db-7bea-4d00-83cd-faf63894bbb2" />
 
 - Sequence Diagram: 
-<img width="1732" height="800" alt="image" src="https://github.com/user-attachments/assets/3e0ca938-2f0f-44d9-9696-7d5b81b32213" />
+<img width="1732" height="600" alt="image" src="https://github.com/user-attachments/assets/3e0ca938-2f0f-44d9-9696-7d5b81b32213" />
 
 - Sequence Diagram: 
-<img width="1718" height="900" alt="image" src="https://github.com/user-attachments/assets/00e59084-4124-499c-a6f3-ca18da5bc584" />
+<img width="1718" height="600" alt="image" src="https://github.com/user-attachments/assets/00e59084-4124-499c-a6f3-ca18da5bc584" />
 
 ### Ricky Paul
 - Conceptual Class Diagram:
