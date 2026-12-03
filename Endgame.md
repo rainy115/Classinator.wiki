@@ -154,7 +154,7 @@ Describe how the work was distributed for development purposes and mention who i
 <img width="1654" height="900" alt="image" src="https://github.com/user-attachments/assets/2a432cf1-7e98-42dd-8ea1-77420ca6152b" />
 
 - Detailed Class Diagram: 
-<img width="900" height="900" alt="image" src="https://github.com/user-attachments/assets/8538e8db-7bea-4d00-83cd-faf63894bbb2" />
+<img width="700" height="900" alt="image" src="https://github.com/user-attachments/assets/8538e8db-7bea-4d00-83cd-faf63894bbb2" />
 
 - Sequence Diagram: 
 <img width="1732" height="600" alt="image" src="https://github.com/user-attachments/assets/3e0ca938-2f0f-44d9-9696-7d5b81b32213" />
