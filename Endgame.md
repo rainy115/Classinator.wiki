@@ -108,9 +108,13 @@ Describe how the work was distributed for development purposes and mention who i
 
 ### Ricky Paul
 - Conceptual Class Diagram:
+<img width="800" alt="conceptual drawio" src="https://github.com/user-attachments/assets/000c09b2-51b2-4950-8f8f-a206e5980024" />
 - Detailed Class Diagram:
+<img width="800" alt="detailed drawio" src="https://github.com/user-attachments/assets/882be9df-5b83-4298-9ed4-3afbb2ae883a" />
 - Sequence Diagram:
+<img width="800" alt="sequence1 drawio" src="https://github.com/user-attachments/assets/a49890c0-12c2-4bba-84eb-a0a4da61a9d5" />
 - Sequence Diagram:
+<img width="800" alt="secquence2 drawio" src="https://github.com/user-attachments/assets/6a8dc8a8-940c-4928-8487-dad616c87b4a" />
 
 ## Agreement minutes with the GTA
 * Chosen feature being the prioritizer + Claudia AI Chatbot Feature
