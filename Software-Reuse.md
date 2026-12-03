@@ -6,7 +6,12 @@
 
 The project reused existing code and functionality from previously implemented components to maintain consistency and avoid duplicating work. This included assignment models, database functionality, API routes, and shared frontend components.
 
-No code was directly copied from external tutorials, Stack Overflow posts, or third-party code examples. Existing project components were reused and adapted as needed. Third-party libraries and frameworks used in the project are credited through their respective documentation.
+External Sources:
+- For Route Handling: https://nextjs.org/docs/app/getting-started/route-handlers
+- For Markdown Conversion: https://medium.com/coding-nexus/words-a-lightning-fast-markdown-parser-built-for-streaming-ai-responses-5584482747c7
+- Also for Markdown: https://github.com/microsoft/markitdown
+- Normalizing: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/normalize
+- https://mongodb.github.io/node-mongodb-native/api-generated/mongoclient.html
 
 ## Was Reuse Beneficial?
 Yes, code reuse was beneficial because it reduced duplicate code and saved development time. It allowed the team to build on existing functionality rather than implementing everything from scratch. It also helped maintain consistency across the application and made integrating different features easier.
