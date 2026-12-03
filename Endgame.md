@@ -1,4 +1,23 @@
 ## Takeaways From UX Design
+### How UX Refined Our Product
+**Ask AI" indicator and overlay with three questions**
+* Before: [screenshot of assignment with no help available]
+* After: [screenshot of indicator in task due view + overlay showing question and answer]
+* Why: the problem is knowing what to do first, not seeing what is due. Putting the help next to the assignment it is about, with preset questions, means they do not have to type or explain context. The loading message shows system status, and the close control keeps the user in charge.
+
+**another one**
+* Before:
+* After:
+* Why:
+
+**one more**
+* Before:
+* After:
+* Why:
+
+### Problems During Design
+
+
 ## Software Design & Implementation
 ### Storyboards:
 
