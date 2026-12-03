@@ -60,7 +60,11 @@ Describe how the work was distributed for development purposes and mention who i
 
 ### Neil Raji John -- 
 
-### Ricky Paul -- 
+### Ricky Paul -- Claudia API Routing + Prompting/Context (100%)
+* Set up Gemini API client
+* Connected the Claudia UI to the Gemini API
+* Provided the model with context on assignments and events
+* Wrote the model system prompt to function for our use case
 
 
 ### Anoushka Chavan
