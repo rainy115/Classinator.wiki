@@ -7,13 +7,18 @@
 - **UX improvement:** The popup keeps Claudia accessible without requiring users to leave their current page. Preset questions also make the feature easier to use because users do not have to come up with a prompt themselves. Loading and error messages help users understand what is happening instead of leaving them unsure whether their request was submitted.
 
 **Upcoming Deadlines and Task Organization**
-* screenshot of the upcoming deadlines here
+<img width="1555" height="526" alt="UpcomingDeadlines" src="https://github.com/user-attachments/assets/e98a8dcb-5908-4b56-b6ca-1c01326765d9" />
+
 * The Upcoming Deadlines section organizes assignments by their due dates so users can quickly identify which tasks need their attention. This gives users a more focused view of their workload instead of requiring them to look through every item on the calendar.
 - **UX improvement:** Organizing assignments by due date helps users prioritize their work and makes important deadlines easier to recognize. It also provides a quick way to check upcoming tasks without navigating through different pages.
 
-**one more**
-* placeholder
-- **UX improvement:**
+**AI-Powered Assignment Priority Ranking**
+
+- <img width="800" alt="PriorityList" src="https://github.com/user-attachments/assets/f2237436-4493-4ed0-b299-06a155886f8e" />
+
+
+* The Priority Ranking list helps users decide which assignments to focus on first. When a user selects “Help me plan my study time,” Claudia reviews unfinished assignments and generates an ordered list using the assignment details. Each item shows its rank, assignment name, course, and due date. Hovering over the “i” icon reveals why the assignment received its ranking. The list is saved to MongoDB so it remains available later.
+- **UX improvement:** The ranked list makes it easier to choose a next task without manually comparing deadlines, priority levels, and difficulty across assignments.
 
 
 ### Problems During Design
