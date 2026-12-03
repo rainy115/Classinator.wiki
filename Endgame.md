@@ -138,16 +138,16 @@ Describe how the work was distributed for development purposes and mention who i
 
 ### Shiv Kumar
 - Conceptual Class Diagram:
-<img width="758" height="209" alt="01_conceptual_class" src="https://github.com/user-attachments/assets/0f3a1cdf-23e7-4db3-902e-5a16cd33c510" />
+<img width="758" height="309" alt="01_conceptual_class" src="https://github.com/user-attachments/assets/0f3a1cdf-23e7-4db3-902e-5a16cd33c510" />
 
 - Detailed Class Diagram:
-<img width="1013" height="275" alt="02_detailed_class" src="https://github.com/user-attachments/assets/49b5eec6-1663-4003-af29-919d4e147f63" />
+<img width="1013" height="475" alt="02_detailed_class" src="https://github.com/user-attachments/assets/49b5eec6-1663-4003-af29-919d4e147f63" />
 
 - Sequence Diagram:
-<img width="3595" height="1265" alt="03_preset_study_plan" src="https://github.com/user-attachments/assets/db293b48-4fc9-4938-9c6e-4d1b91cc3296" />
+<img width="3595" height="1165" alt="03_preset_study_plan" src="https://github.com/user-attachments/assets/db293b48-4fc9-4938-9c6e-4d1b91cc3296" />
 
 - Sequence Diagram:
-<img width="3595" height="1075" alt="04_custom_question" src="https://github.com/user-attachments/assets/d1428b35-050b-4cba-ba13-8e6219c4c891" />
+<img width="3595" height="975" alt="04_custom_question" src="https://github.com/user-attachments/assets/d1428b35-050b-4cba-ba13-8e6219c4c891" />
 
 ### Neil Raji John
 - Conceptual Class Diagram: 
