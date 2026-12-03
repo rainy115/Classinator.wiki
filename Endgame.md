@@ -20,14 +20,14 @@
 * The Priority Ranking list helps users decide which assignments to focus on first. When a user selects “Help me plan my study time,” Claudia reviews unfinished assignments and generates an ordered list using the assignment details. Each item shows its rank, assignment name, course, and due date. Hovering over the “i” icon reveals why the assignment received its ranking. The list is saved to MongoDB so it remains available later.
 - **UX improvement:** The ranked list makes it easier to choose a next task without manually comparing deadlines, priority levels, and difficulty across assignments.
 
-
 ### Problems During Design
 **Problem 1: Supporting Repeating Assignments**
 * Problem: The original assignment design did not fully account for assignments that repeat on a regular schedule. Users needed a way to set assignment frequency instead of manually creating each occurrence.
 
 * Design solution: The team needed to update the assignment recording process to include frequency settings. This could involve adding a settings section or bar to the Add/Edit Assignment interface.
 
-* [screenshot of add/edit assignment design diagram or earlier version of the assignment form alongside the updated design showing the frequency settings]
+*  <img width="782" height="735" alt="Screenshot 2026-12-03 102615" src="https://github.com/user-attachments/assets/38efb389-e6a0-48df-91a3-80175e20b6b1" />
+
 
 **Problem 2: Filtering the Timeline by Date Range**
 * Problem: The original timeline view did not provide users with an easy way to view assignments and events within a specific timeframe. Showing everything from the current date onward could make it harder for users to focus on a particular period.
