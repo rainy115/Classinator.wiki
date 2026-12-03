@@ -1,7 +1,8 @@
 ## Takeaways From UX Design
 ### How UX Refined Our Product
 **Claudia AI Assistant Interface**
-* [screenshot of claudia pop up showing preset questions here]
+<img width="571" height="347" alt="Screenshot 2026-12-03 101452" src="https://github.com/user-attachments/assets/ae192f37-38a6-443e-b050-e502e8fd168f" />
+
 * The Claudia AI assistant was added to the Upcoming Deadlines section through an easily accessible button. Clicking the button opens a popup containing three preset questions that users can select to get help organizing and prioritizing their assignments. The interface also includes loading and error states to provide feedback while the assistant processes a request.
 - **UX improvement:** The popup keeps Claudia accessible without requiring users to leave their current page. Preset questions also make the feature easier to use because users do not have to come up with a prompt themselves. Loading and error messages help users understand what is happening instead of leaving them unsure whether their request was submitted.
 
