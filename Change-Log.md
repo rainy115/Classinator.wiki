@@ -14,6 +14,8 @@
 | 2026-11-12 | Allison Tran | Requirements/Design | No changes identified | Existing requirements and design were maintained. |
 | 2026-11-12 | Ricky Paul | Timeline Database Functionality | During implementation | Connected timeline view to MongoDB to load in real user assignments and events. |
 | 2026-11-12 | Ricky Paul | Timeline View UI/Logic | During implementation | Added "To" and "From" fields to the timeline view UI, allowing users to view their timeline of events and assignments from a specific timeframe. On default, the timeline shows events and assignments from the current date onwards. |
+| 2026-12-01 | Allison Tran | Claudia UI Implementation | During implementation | Created the Claudia assistant interface, including the Ask Claudia indicator, popup overlay, three preset questions, loading and error states, and response display. Added styling and integrated the component into the Upcoming Deadlines view. |
 | 2026-12-01 | Ricky Paul | Claudia API Routing | During implementation | Connected the Claudia popup to Gemini through /api/claudia which calls Gemini through GeminiClient and sends the answer back to UI. |
 | 2026-12-01 | Ricky Paul | Claudia Prompt Context | During implementation | Supplied assignment and event information to the model system prompt, filtering out any already completed events/assignments as well. |
+
 
