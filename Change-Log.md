@@ -17,5 +17,5 @@
 | 2026-12-01 | Allison Tran | Claudia UI Implementation | During implementation | Created the Claudia assistant interface, including the Ask Claudia indicator, popup overlay, three preset questions, loading and error states, and response display. Added styling and integrated the component into the Upcoming Deadlines view. |
 | 2026-12-01 | Ricky Paul | Claudia API Routing | During implementation | Connected the Claudia popup to Gemini through /api/claudia which calls Gemini through GeminiClient and sends the answer back to UI. |
 | 2026-12-01 | Ricky Paul | Claudia Prompt Context | During implementation | Supplied assignment and event information to the model system prompt, filtering out any already completed events/assignments as well. |
-
-
+| 2026-12-2 | Anoushka Chavan | Main UI | During implementation | Updated `page.js` to include a sidebar that shows the rest of what was expected in our storyboard. |
+| 2026-12-2 | Anoushka Chavan | Prioritizer | During implementation | Added the Prioritizer UI component as a list of all ranked courses for the calendar based on Claudia's response. |
