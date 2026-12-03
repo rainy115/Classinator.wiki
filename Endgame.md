@@ -7,7 +7,7 @@
 - **UX improvement:** The popup keeps Claudia accessible without requiring users to leave their current page. Preset questions also make the feature easier to use because users do not have to come up with a prompt themselves. Loading and error messages help users understand what is happening instead of leaving them unsure whether their request was submitted.
 
 **Upcoming Deadlines and Task Organization**
-<img width="1555" height="526" alt="UpcomingDeadlines" src="https://github.com/user-attachments/assets/e98a8dcb-5908-4b56-b6ca-1c01326765d9" />
+<img width="800" alt="UpcomingDeadlines" src="https://github.com/user-attachments/assets/e98a8dcb-5908-4b56-b6ca-1c01326765d9" />
 
 * The Upcoming Deadlines section organizes assignments by their due dates so users can quickly identify which tasks need their attention. This gives users a more focused view of their workload instead of requiring them to look through every item on the calendar.
 - **UX improvement:** Organizing assignments by due date helps users prioritize their work and makes important deadlines easier to recognize. It also provides a quick way to check upcoming tasks without navigating through different pages.
@@ -26,7 +26,7 @@
 
 * Design solution: The team needed to update the assignment recording process to include frequency settings. This could involve adding a settings section or bar to the Add/Edit Assignment interface.
 
-*  <img width="782" height="735" alt="Screenshot 2026-12-03 102615" src="https://github.com/user-attachments/assets/38efb389-e6a0-48df-91a3-80175e20b6b1" />
+*  <img width="500"  alt="Screenshot 2026-12-03 102615" src="https://github.com/user-attachments/assets/38efb389-e6a0-48df-91a3-80175e20b6b1" />
 
 
 **Problem 2: Filtering the Timeline by Date Range**
